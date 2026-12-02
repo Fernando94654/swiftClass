@@ -4,3 +4,6 @@ xcuserdata/
 *.zip
 build/
 DerivedData/
+.env
+*.key
+*.pem
