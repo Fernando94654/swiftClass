@@ -173,7 +173,7 @@ app.get('/libros', verificarToken, async (req, res) => {
 });
 
 
-app.post('/libros', verificarToken, requiereLibroValido, async (req, res) => {
+app.post('/libros', verificarToken, soloRol('admin'), requiereLibroValido, async (req, res) => {
   try {
     const { titulo, autor } = req.body;
     const result = await pool.query(
@@ -188,7 +188,7 @@ app.post('/libros', verificarToken, requiereLibroValido, async (req, res) => {
 });
 
 
-app.put('/libros/:id', verificarToken, requiereIdValido, requiereLibroValido, async (req, res) => {
+app.put('/libros/:id', verificarToken, soloRol('admin'), requiereIdValido, requiereLibroValido, async (req, res) => {
   try {
     const { titulo, autor } = req.body;
     const result = await pool.query(
@@ -206,7 +206,7 @@ app.put('/libros/:id', verificarToken, requiereIdValido, requiereLibroValido, as
 });
 
 
-app.delete('/libros/:id', verificarToken, requiereIdValido, async (req, res) => {
+app.delete('/libros/:id', verificarToken, soloRol('admin'), requiereIdValido, async (req, res) => {
   try {
     const result = await pool.query('DELETE FROM libros WHERE id = $1', [req.libroId]);
     if (result.rowCount === 0) {

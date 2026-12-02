@@ -9,9 +9,9 @@
 |---|---|---|
 | POST | /login | public, returns `{ token, tipo, expira_en }` |
 | GET | /libros | `verificarToken` |
-| POST | /libros | `verificarToken` |
-| PUT | /libros/:id | `verificarToken` |
-| DELETE | /libros/:id | `verificarToken` |
+| POST | /libros | `verificarToken` + `soloRol('admin')` |
+| PUT | /libros/:id | `verificarToken` + `soloRol('admin')` |
+| DELETE | /libros/:id | `verificarToken` + `soloRol('admin')` |
 
 All queries are parameterized (`$1, $2...`). `:id` is validated as a positive integer, title and author are required (max 100 chars).
 
@@ -28,7 +28,7 @@ docker restart nginx-proxy
 Smoke test from any machine on the campus network or VPN:
 
 ```bash
-EMAIL=alumno@tec.mx PASSWORD='...' ./api/test_api.sh
+EMAIL=admin@tec.mx PASSWORD='...' ./api/test_api.sh
 ```
 
 ## App structure

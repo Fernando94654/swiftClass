@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Smoke tests for the /libros CRUD over HTTPS using the local CA
-# Usage: EMAIL=alumno@tec.mx PASSWORD=... ./test_api.sh
+# Usage: EMAIL=admin@tec.mx PASSWORD=... ./test_api.sh
 set -uo pipefail
 
 IP_VM="${IP_VM:-10.14.255.73}"
