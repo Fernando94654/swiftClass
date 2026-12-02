@@ -1,0 +1,18 @@
+== 1. HTTP -> HTTPS redirect ==
+[OK]   Redirección 301 en puerto 80 (esperado=301, obtenido=301)
+== 2. Acceso sin token ==
+[OK]   Rechazo sin token (esperado=401, obtenido=401)
+== 3. Login usuario normal ==
+[OK]   Login devolvió token
+== 4. Lectura de /libros con token ==
+[OK]   Lectura de libros autenticada (esperado=200, obtenido=200)
+== 5. Perfil con token ==
+[OK]   Perfil autenticado (esperado=200, obtenido=200)
+== 6. Crear libro con usuario normal (debe fallar) ==
+[OK]   Creación rechazada sin rol admin (esperado=403, obtenido=403)
+== 7. Login admin + creación de libro ==
+[OK]   Creación aceptada con rol admin (esperado=201, obtenido=201)
+== 8. Certificado sin --cacert debe ser rechazado ==
+[OK]   curl sin --cacert rechaza el certificado de la CA local
+
+Resumen: 8 pruebas OK, 0 fallidas
