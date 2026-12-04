@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "title": "AI en Ecosistema Apple",
+    "category": "Conferencia",
+    "symbol": "brain",
+    "startTime": "11:00",
+    "speaker": "Joaquín Ramírez",
+    "location": "Auditorio",
+    "remainingSeats": 12
+  },
+  {
+    "id": 2,
+    "title": "Panel Perspectiva Industria",
+    "category": "Conferencia",
+    "symbol": "building.2.fill",
+    "startTime": "11:30",
+    "speaker": "Distintas Empresas",
+    "location": "Auditorio",
+    "remainingSeats": 8
+  },
+  {
+    "id": 3,
+    "title": "Apple CarPlay Lamborghini",
+    "category": "Conferencia",
+    "symbol": "steeringwheel",
+    "startTime": "12:00",
+    "speaker": "Julio Meza",
+    "location": "Auditorio",
+    "remainingSeats": 5
+  },
+  {
+    "id": 4,
+    "title": "Swift Student Challenge & Apple Academy",
+    "category": "Conferencia",
+    "symbol": "graduationcap.fill",
+    "startTime": "12:30",
+    "speaker": "Leo González y Leo Corona",
+    "location": "Auditorio",
+    "remainingSeats": 3
+  },
+  {
+    "id": 5,
+    "title": "Comida y Networking",
+    "category": "Startup Connect",
+    "symbol": "fork.knife",
+    "startTime": "13:30",
+    "speaker": "Networking Session",
+    "location": "Innovation Hall",
+    "remainingSeats": 2
+  },
+  {
+    "id": 6,
+    "title": "Startup Connect",
+    "category": "Startup Connect",
+    "symbol": "sparkles",
+    "startTime": "14:00",
+    "speaker": "Empresas Invitadas",
+    "location": "Innovation Hall",
+    "remainingSeats": 1
+  },
+  {
+    "id": 7,
+    "title": "IA con Foundation Models",
+    "category": "Taller",
+    "symbol": "cpu",
+    "startTime": "15:30",
+    "speaker": "Joaquín Ramírez",
+    "location": "Venture Café",
+    "remainingSeats": 2
+  },
+  {
+    "id": 8,
+    "title": "De la Idea a la App Store",
+    "category": "Taller",
+    "symbol": "app.badge",
+    "startTime": "15:30",
+    "speaker": "Belong",
+    "location": "Emprendimiento Gateway",
+    "remainingSeats": 1
+  },
+  {
+    "id": 9,
+    "title": "Desarrolla Apps para Apple CarPlay",
+    "category": "Taller",
+    "symbol": "car.fill",
+    "startTime": "16:30",
+    "speaker": "Julio Meza",
+    "location": "Emprendimiento Gateway",
+    "remainingSeats": 3
+  },
+  {
+    "id": 10,
+    "title": "WWDC & Swift Student Challenge",
+    "category": "Taller",
+    "symbol": "chevron.left.forwardslash.chevron.right",
+    "startTime": "17:00",
+    "speaker": "Leo González y Leo Corona",
+    "location": "Venture Café",
+    "remainingSeats": 2
+  }
+]

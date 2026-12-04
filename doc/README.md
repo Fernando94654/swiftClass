@@ -14,6 +14,7 @@ Read in order, or jump to the topic. Also see `refer.md` (which folder to copy f
 - [Swift Testing](10-swift-testing.md)
 - [Foundation Models (Apple Intelligence)](11-foundation-models.md)
 - [HCAI Framework and accessibility](12-hcai-accessibility.md)
+- [Exam review (checkpoint 2: activities)](13-exam-review.md)
 
 - [Which activity/checkpoint to use as a template](refer.md)
 - [Cheatsheet](../ExamPrep/CHEATSHEET.md) · [How-to guides](../ExamPrep/HOWTO.md)
